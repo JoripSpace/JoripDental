@@ -108,3 +108,5 @@ footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;p
  thead{display:none}tbody tr{display:grid;grid-template-columns:1fr auto;padding:16px 0}tbody th{grid-column:1/-1;padding:0 0 6px}td,td:last-child{width:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+aside{padding:8px 20px;background:var(--wine);color:#fff;font-size:15px;text-align:center}
+aside a{color:inherit;font-weight:700}
