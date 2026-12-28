@@ -2,7 +2,7 @@
 import {toothMesh,screwMesh} from './mesh.js'
 import {SOLID_V,SOLID_F,FLAT_V,FLAT_F,FOAM_V,FOAM_F} from './shaders.js'
 
-const MAX_PIXELS=1.5e6,FOAM=40,REST=16 // REST: 손대지 않으면 멈추는 시간(초)
+const MAX_PIXELS=3.3e6,FOAM=40,REST=16 // REST: 손대지 않으면 멈추는 시간(초)
 const ROT=[0,.2,.36,.62,.86]
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t,smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)}
 
