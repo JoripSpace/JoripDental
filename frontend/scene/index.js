@@ -1,4 +1,4 @@
-// 치과 첫 화면: 치아를 돌려 보고, 단계를 고르면 반으로 열어 충치와 치료를 보여 준다. 설명 글은 app.js가 바꾼다.
+// 치과 메인 화면: 치아를 돌려 보고, 단계를 고르면 반으로 열어 충치와 치료를 보여 준다. 설명 글은 app.js가 바꾼다.
 import {toothMesh,screwMesh} from './mesh.js'
 import {SOLID_V,SOLID_F,FLAT_V,FLAT_F,FOAM_V,FOAM_F} from './shaders.js'
 
