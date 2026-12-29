@@ -1,4 +1,4 @@
-:root{--gum:#ffb5a7;--pale:#ffe9e3;--wine:#4a0e1b;--dentin:#ffe49c;--ink:#33141a;--line:#e9cfc9}
+:root{--in:max(clamp(20px,6vw,110px),(100vw - 1200px)/2);--wide:max(clamp(20px,4vw,64px),(100vw - 1400px)/2);--gum:#ffb5a7;--pale:#ffe9e3;--wine:#4a0e1b;--dentin:#ffe49c;--ink:#33141a;--line:#e9cfc9}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:400 17px/1.7 'Pretendard Variable',Pretendard,'Malgun Gothic',sans-serif;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:break-word}
@@ -10,7 +10,7 @@ a{color:inherit;text-decoration:none}ul,ol{list-style:none;padding:0}button,inpu
 .solid{background:var(--wine);color:#fff}.solid:hover{background:#6d1a2c}.line:hover{background:rgb(255 255 255/.35)}
 
 .hero{position:relative;height:100svh;min-height:680px;max-height:1100px;background:var(--gum);color:var(--wine);overflow:hidden;display:flex;flex-direction:column}
-header{position:relative;z-index:3;display:flex;align-items:center;gap:32px;padding:22px clamp(20px,4vw,64px)}
+header{position:relative;z-index:3;display:flex;align-items:center;gap:32px;padding:22px var(--wide)}
 .logo{font:400 26px/1 'Gowun Dodum',sans-serif;letter-spacing:-.04em}
 nav{display:flex;gap:26px;margin-left:auto}nav a{padding:8px 0;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .call{font-weight:700;font-variant-numeric:tabular-nums}
@@ -18,7 +18,7 @@ nav{display:flex;gap:26px;margin-left:auto}nav a{padding:8px 0;font-weight:500}n
 .model canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
 .still{position:absolute;right:13%;top:50%;height:66%;width:auto;transform:translateY(-52%)}
 .live .still{visibility:hidden}.ready canvas{opacity:1}
-.copy{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;width:min(520px,44vw);margin-left:clamp(20px,6vw,110px);pointer-events:none}
+.copy{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;width:min(520px,44vw);margin-left:var(--wide);pointer-events:none}
 .copy a,.copy button{pointer-events:auto}
 h1{font-size:clamp(46px,5.9vw,96px);line-height:1.08}
 .intro p{margin:24px 0 30px;max-width:410px;font-size:18px}
@@ -31,7 +31,7 @@ h1{font-size:clamp(46px,5.9vw,96px);line-height:1.08}
 dl{margin:22px 0 26px;border-top:1.5px solid var(--wine);max-width:450px}
 dl div{display:grid;grid-template-columns:64px 1fr;padding:10px 0;border-bottom:1px solid rgb(74 14 27/.28)}
 dt{font-weight:700}dd{margin:0;font-variant-numeric:tabular-nums}
-.pickbar{position:relative;z-index:3;display:grid;grid-template-columns:.8fr repeat(4,1fr);margin:0 clamp(20px,4vw,64px) 30px}
+.pickbar{position:relative;z-index:3;display:grid;grid-template-columns:.8fr repeat(4,1fr);margin:0 var(--wide) 30px}
 .pickbar button{position:relative;border:0;background:none;padding:26px 14px 6px 0;text-align:left;font-weight:500;cursor:pointer;opacity:.78}
 .pickbar b{margin-right:7px}
 .pickbar button::before{content:'';position:absolute;left:0;right:0;top:8px;height:3px;background:var(--wine);opacity:.28}
@@ -39,24 +39,24 @@ dt{font-weight:700}dd{margin:0;font-variant-numeric:tabular-nums}
 .pickbar [aria-pressed=true]{opacity:1;font-weight:700}.pickbar [aria-pressed=true] i{background:#fff;transform:scale(1.35)}
 .pickbar button:hover{opacity:1}
 
-section h2{font-size:clamp(34px,4.4vw,64px)}
-.first{background:var(--dentin);padding:clamp(72px,9vw,130px) clamp(20px,6vw,110px)}
+section h2{font-size:clamp(32px,3.5vw,52px)}
+.first{background:var(--dentin);padding:clamp(64px,6.7vw,110px) var(--in)}
 .first em{font-style:normal;background:linear-gradient(var(--wine),var(--wine)) 0 96%/100% 3px no-repeat}
 .first ol{display:flex;margin-top:56px;gap:4px}
 .first li{flex:var(--m) 1 0;min-width:170px;border-top:22px solid var(--wine);padding:18px 20px 0 0}
 .first li:nth-child(even){border-color:#c8576a}
 .first b{font-size:15px}.first h3{font-size:23px;line-height:1.35;margin:2px 0 6px}
 
-.gentle{background:var(--wine);color:#fff;padding:clamp(72px,9vw,130px) 0 0;overflow:hidden}
-.gentle h2{padding:0 clamp(20px,6vw,110px)}
-.gentle ul{position:relative;display:flex;gap:6px;margin-top:clamp(48px,6vw,84px);padding:0 clamp(8px,1vw,20px) 74px}
-.gentle li{flex:1 1 0;min-width:0;background:linear-gradient(#fff 62%,#fff3dc);color:var(--ink);border-radius:80px 80px 34px 34px/70px 70px 60px 60px;padding:58px clamp(20px,2.3vw,40px) 76px;transition:transform .5s cubic-bezier(.2,1.4,.4,1)}
+.gentle{background:var(--wine);color:#fff;padding:clamp(64px,6.7vw,110px) 0 0;overflow:hidden}
+.gentle h2{padding:0 var(--in)}
+.gentle ul{position:relative;display:flex;gap:6px;max-width:1240px;margin:clamp(40px,4vw,60px) auto 0;padding:0 clamp(8px,1vw,20px) 74px}
+.gentle li{flex:1 1 0;min-width:0;background:linear-gradient(#fff 62%,#fff3dc);color:var(--ink);border-radius:80px 80px 34px 34px/70px 70px 60px 60px;padding:54px clamp(20px,2.1vw,30px) 72px;transition:transform .5s cubic-bezier(.2,1.4,.4,1)}
 .gentle li:nth-child(2),.gentle li:nth-child(3){padding-top:72px}
 .gentle li:hover{transform:translateY(-16px)}
-.gentle h3{font-size:clamp(24px,2.1vw,33px);margin-bottom:14px}
+.gentle h3{font-size:clamp(23px,1.8vw,27px);margin-bottom:14px}
 .gentle ul::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:104px;background:radial-gradient(ellipse 50% 24px at 50% 0,transparent 98%,var(--gum) 100%) 0 0/25% 100%}
 
-.cost{padding:clamp(72px,9vw,130px) clamp(20px,6vw,110px)}
+.cost{padding:clamp(64px,6.7vw,110px) var(--in)}
 .cost-head{display:flex;justify-content:space-between;align-items:end;gap:24px 60px;flex-wrap:wrap;margin-bottom:36px}
 .cost-head p{max-width:440px}
 table{width:100%;border-collapse:collapse}thead th{font-size:15px;text-align:left;padding-bottom:12px}
@@ -66,9 +66,9 @@ small{display:block;font-size:15px;font-weight:400;color:#74515a}
 td{width:18%;white-space:nowrap;font-variant-numeric:tabular-nums}td:last-child,thead th:last-child{text-align:right;width:26%}td:last-child{font-size:21px;font-weight:600}
 
 .visit{display:grid;grid-template-columns:1.35fr 1fr;background:var(--pale)}
-.book,.when{padding:clamp(64px,8vw,120px) clamp(20px,5vw,90px)}
+.book,.when{padding:clamp(60px,6vw,100px) clamp(20px,5vw,72px)}
 .when{background:var(--gum);color:var(--wine)}
-.visit h2{font-size:clamp(30px,3.2vw,46px)}
+.visit h2{font-size:clamp(28px,2.7vw,40px)}
 .book>p{margin:10px 0 32px}
 #fields{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px}
 .pick,.wide{grid-column:1/-1}.pick>span,.write span{display:block;font-weight:600;margin-bottom:9px}
@@ -82,7 +82,7 @@ td{width:18%;white-space:nowrap;font-variant-numeric:tabular-nums}td:last-child,
 .week{margin:22px 0 16px}.week li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgb(74 14 27/.25);font-variant-numeric:tabular-nums}
 .week b{font-weight:500;width:76px}.week em{order:3;margin-left:auto;font-style:normal;font-size:15px;font-weight:700}.week [aria-current] :is(b,span){font-weight:800}
 .when h2:not(:first-child){margin-top:52px}.place{margin-top:14px;font-size:19px;font-weight:600}.tips{margin:8px 0 26px}
-footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;padding:30px clamp(20px,4vw,64px);background:var(--wine);color:#ffd9d1;font-size:15px}
+footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;padding:30px var(--in);background:var(--wine);color:#ffd9d1;font-size:15px}
 
 @media(max-width:900px){
  nav{display:none}header{justify-content:space-between;padding:18px 20px}
@@ -110,3 +110,7 @@ footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;p
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 aside{padding:8px 20px;background:var(--wine);color:#fff;font-size:15px;text-align:center}
 aside a{color:inherit;font-weight:700}
+
+/* 가운데로 모으기 */
+.gentle ul::before{content:'';position:absolute;bottom:-1px;height:104px;left:calc(50% - 50vw);width:100vw;background:linear-gradient(90deg,var(--gum) calc(50% - 602px),transparent 0 calc(50% + 602px),var(--gum) 0)}
+@media(min-width:901px){.first>h2,.gentle>h2{text-align:center}.book{padding-left:var(--in)}.when{padding-right:var(--in)}}
